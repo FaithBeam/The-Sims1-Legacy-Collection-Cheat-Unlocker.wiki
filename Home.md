@@ -1,4 +1,4 @@
-This unlocks cheats that are normally disabled in the release build of The Sims. A couple useful cheats are:
+This unlocks cheats that are normally disabled in the release build of The Sims. A few useful cheats are:
 - money x
   - money 100000 - gives you 100000 simoleons
 - magic_tokens <quantity>
