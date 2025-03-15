@@ -1,6 +1,8 @@
 This unlocks cheats that are normally disabled in the release build of The Sims. A couple useful cheats are:
 - money x
   - money 100000 - gives you 100000 simoleons
+- magic_tokens <quantity>
+  - Adds X magic tokens to a family
 - edit_char
   - edit the current character in the character creator 
   - do not use this while a pet is selected otherwise your game will crash
